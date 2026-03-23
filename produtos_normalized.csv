@@ -1,0 +1,151 @@
+name,price,code,actual_category
+transponder ais maré magnum,33122.52,1,eletrônicos
+transponder furuno marlin,13998.15,2,eletrônicos
+radar furuno pulse leviathan,9024.19,3,eletrônicos
+rádio ais hydro tidal zen,3381.88,4,eletrônicos
+piloto automático furuno storm,23669.01,5,eletrônicos
+transponder ais vector,11820.21,6,eletrônicos
+radar ais zen,19518.77,7,eletrônicos
+gps ais zen,4984.15,8,eletrônicos
+transponder ais titan pulse,39705.5,9,eletrônicos
+piloto automático simrad titan flux magnum,32033.04,10,eletrônicos
+gps furuno swift leviathan poseidon,36231.91,11,eletrônicos
+gps ais drift flux vox,2726.18,12,eletrônicos
+radar simrad boost,7747.1,13,eletrônicos
+rádio furuno zen swift,35811.08,14,eletrônicos
+radar garmin tidal thrust,27899.76,15,eletrônicos
+sonda garmin axis,30005.99,16,eletrônicos
+rádio ais oceanic pulse,14038.78,17,eletrônicos
+rádio simrad axis,26572.45,18,eletrônicos
+sonda lowrance tidal storm vox,16432.35,19,eletrônicos
+radar ais marlin,30833.44,20,eletrônicos
+gps ais nautic thrust,8734.56,21,eletrônicos
+transponder furuno force ion,39452.86,22,eletrônicos
+piloto automático furuno torque peak,11178.63,23,eletrônicos
+gps ais orca marlin velocity,23232.18,24,eletrônicos
+rádio lowrance nitro thrust barracuda,12126.46,25,eletrônicos
+piloto automático furuno core boost flux,17283.18,26,eletrônicos
+gps garmin vortex maré drift,16511.45,27,eletrônicos
+piloto automático ais core,14258.56,28,eletrônicos
+rádio simrad orca,36510.34,29,eletrônicos
+transponder ais boost,32247.87,30,eletrônicos
+transponder furuno pulse axis,8283.11,31,eletrônicos
+sonda ais impulse oceanic zenith,12502.46,32,eletrônicos
+transponder garmin drift vortex marlin,6715.77,33,eletrônicos
+transponder ais helix torque,4917.53,34,eletrônicos
+radar furuno swift,11005.53,35,eletrônicos
+radar lowrance aqua pulse,22601.39,36,eletrônicos
+gps lowrance evo storm drift,6067.71,37,eletrônicos
+rádio ais force,26461.14,38,eletrônicos
+gps furuno vector,29632.83,39,eletrônicos
+sonda furuno maré tidal,14184.04,40,eletrônicos
+gps simrad flow pulse,10600.0,41,eletrônicos
+transponder lowrance axis,5992.84,42,eletrônicos
+sonda ais barracuda,35096.86,43,eletrônicos
+gps simrad zen hydra peak,10806.84,44,eletrônicos
+gps furuno current,9903.71,45,eletrônicos
+sonda ais magnum boost,4983.77,46,eletrônicos
+rádio simrad tidal aqua,6122.96,47,eletrônicos
+gps furuno magnum drift,14736.35,48,eletrônicos
+sonda furuno swift,13264.25,49,eletrônicos
+piloto automático simrad poseidon magnum,11275.99,50,eletrônicos
+motor diesel tohatsu evo zenith 16hp,64158.99,51,propulsão
+motor diesel honda zen tidal mako 26hp,13704.1,52,propulsão
+motor elétrico torqeedo zen titan hydra 129hp,53675.01,53,propulsão
+motor de popa yamaha evo dash 155hp,121534.82,54,propulsão
+motor diesel volvo flow oceanic 259hp,109987.2,55,propulsão
+motor elétrico torqeedo velocity swift 74hp,42988.77,56,propulsão
+motor de popa honda vector kinetic 174hp,118790.57,57,propulsão
+motor de popa tohatsu ion core nautic 53hp,108824.59,58,propulsão
+motor diesel yanmar hydro magnum boost 267hp,87166.14,59,propulsão
+motor de popa honda velocity drift 258hp,108751.09,60,propulsão
+motor diesel honda prime 84hp,28018.63,61,propulsão
+motor diesel yanmar velocity 37hp,102221.97,62,propulsão
+motor elétrico torqeedo ion orca vox 186hp,139957.67,63,propulsão
+motor elétrico yamaha swift drift current 265hp,111505.55,64,propulsão
+motor de popa torqeedo nautic swift 223hp,25557.7,65,propulsão
+motor de popa tohatsu poseidon helix prime 135hp,12571.63,66,propulsão
+motor de popa yamaha mako 108hp,85789.05,67,propulsão
+motor de popa honda ion vox prime 163hp,66897.1,68,propulsão
+motor de popa torqeedo ultra impulse 292hp,45265.02,69,propulsão
+motor diesel parsun boost helix velocity 146hp,34355.43,70,propulsão
+motor elétrico torqeedo pulse 300hp,130174.06,71,propulsão
+motor de popa volvo hydro dash 256hp,99664.64,72,propulsão
+motor de popa torqeedo core hydra flux 162hp,143159.93,73,propulsão
+motor de popa honda torque 228hp,86558.56,74,propulsão
+motor diesel volvo flow leviathan maré 187hp,32768.38,75,propulsão
+motor diesel honda aero 205hp,148198.23,76,propulsão
+motor diesel tohatsu vector 197hp,44704.67,77,propulsão
+motor elétrico honda mako axis 131hp,121761.56,78,propulsão
+motor diesel tohatsu zenith 60hp,66146.85,79,propulsão
+motor de popa volvo maré 69hp,129223.84,80,propulsão
+motor elétrico torqeedo barracuda magnum helix 101hp,122148.49,81,propulsão
+motor elétrico volvo nautic vox 118hp,51634.04,82,propulsão
+motor diesel yanmar dash nitro 184hp,134803.88,83,propulsão
+motor de popa torqeedo zenith peak thrust 212hp,43423.88,84,propulsão
+motor de popa parsun impulse 162hp,38578.7,85,propulsão
+motor diesel volvo helix evo force 144hp,93523.13,86,propulsão
+motor elétrico volvo boost 225hp,66859.9,87,propulsão
+motor diesel tohatsu kinetic poseidon 113hp,48336.49,88,propulsão
+motor elétrico yamaha orca storm zenith 11hp,78678.05,89,propulsão
+motor de popa yamaha thrust marlin nexus 182hp,79097.33,90,propulsão
+motor elétrico tohatsu zenith oceanic 113hp,134886.02,91,propulsão
+motor elétrico yamaha nautic kraken 133hp,88854.1,92,propulsão
+motor elétrico yamaha flow 204hp,100477.01,93,propulsão
+motor de popa volvo magnum 276hp,40750.84,94,propulsão
+motor diesel honda leviathan 133hp,69808.04,95,propulsão
+motor de popa tohatsu boost swift 126hp,70620.84,96,propulsão
+motor de popa tohatsu evo 168hp,135335.07,97,propulsão
+motor diesel parsun velocity abyss orca 235hp,79361.13,98,propulsão
+motor elétrico honda flux ultra 273hp,107266.66,99,propulsão
+motor elétrico honda vector abyss 220hp,104600.24,100,propulsão
+cabo de nylon delta vortex,463.4,101,ancoragem
+cabo de nylon bruce nexus,832.02,102,ancoragem
+âncora delta swift,1789.19,103,ancoragem
+cabo de nylon delta zen vortex storm,3713.02,104,ancoragem
+cabo de nylon danforth prime,309.54,105,ancoragem
+âncora danforth nitro titan vox,4384.87,106,ancoragem
+boia de arqueamento bruce tidal marlin,1513.38,107,ancoragem
+boia de arqueamento bruce titan,3345.56,108,ancoragem
+cabo de nylon danforth evo aqua mako,622.7,109,ancoragem
+corrente bruce current,2495.51,110,ancoragem
+boia de arqueamento danforth aero dash,4285.23,111,ancoragem
+corrente danforth tidal,2180.95,112,ancoragem
+âncora delta mako ultra,4394.96,113,ancoragem
+boia de arqueamento danforth tidal zen swift,799.29,114,ancoragem
+cabo de nylon delta force magnum leviathan,830.59,115,ancoragem
+cabo de nylon delta velocity oceanic abyss,2575.52,116,ancoragem
+corrente danforth zen abyss axis,4103.01,117,ancoragem
+boia de arqueamento delta force vox,4315.11,118,ancoragem
+âncora bruce aqua,3255.82,119,ancoragem
+boia de arqueamento danforth flux tidal,3124.49,120,ancoragem
+boia de arqueamento delta nexus,4349.86,145,ancoragem
+âncora danforth oceanic helix flux,3694.27,121,ancoragem
+corrente danforth zenith oceanic torque,1322.47,122,ancoragem
+cabo de nylon danforth orca aero,2777.07,123,ancoragem
+corrente delta axis,3769.93,124,ancoragem
+cabo de nylon danforth kinetic,3402.07,125,ancoragem
+corrente danforth hydro,2677.06,126,ancoragem
+cabo de nylon delta velocity core mako,1549.35,127,ancoragem
+boia de arqueamento bruce marlin hydra,4650.72,128,ancoragem
+corrente delta boost,3266.21,129,ancoragem
+boia de arqueamento delta zen boost vortex,4144.09,130,ancoragem
+boia de arqueamento danforth core vortex,963.59,131,ancoragem
+corrente bruce nautic evo,1562.97,132,ancoragem
+âncora bruce core pulse,1892.72,133,ancoragem
+âncora delta storm vox,4717.61,134,ancoragem
+cabo de nylon danforth titan poseidon,1644.51,135,ancoragem
+cabo de nylon bruce flux hydro,1973.5,136,ancoragem
+âncora danforth impulse,3385.47,137,ancoragem
+boia de arqueamento delta peak boost thrust,4183.05,138,ancoragem
+boia de arqueamento danforth torque,1424.88,139,ancoragem
+boia de arqueamento bruce dash titan pulse,3134.58,140,ancoragem
+boia de arqueamento bruce nexus abyss,4781.8,141,ancoragem
+âncora danforth vector evo,826.41,142,ancoragem
+âncora delta hydra kraken velocity,4436.43,143,ancoragem
+boia de arqueamento bruce barracuda,2214.14,144,ancoragem
+corrente delta vox ion,495.98,146,ancoragem
+corrente danforth force leviathan impulse,3030.08,147,ancoragem
+âncora delta force barracuda mako,4785.56,148,ancoragem
+cabo de nylon bruce core,1163.62,149,ancoragem
+cabo de nylon danforth magnum vox,1645.66,150,ancoragem
